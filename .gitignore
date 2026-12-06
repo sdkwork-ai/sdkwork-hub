@@ -27,3 +27,18 @@ tmp/
 .sdkwork/secrets/
 
 # SDK sources are managed as gitlinks and must never be ignored.
+
+# ---- auto-audited: local artifacts that must never be committed ----
+*.key
+*.pem
+*.p12
+*.pfx
+*.keystore
+temp/
+*.tmp
+*.temp
+.cache/
+.turbo/
+.next/
+build/
+target/
