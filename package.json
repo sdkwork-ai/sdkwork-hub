@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "SDKWork API and SDK hub: gitlink registry, derived catalog, and agent context.",
-  "packageManager": "pnpm@12.4.1",
+  "packageManager": "pnpm@12.29.0",
   "engines": {
     "node": ">=20"
   },

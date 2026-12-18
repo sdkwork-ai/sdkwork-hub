@@ -1,3 +1,5 @@
 packages:
   - tools
   - mcp
+autoInstallPeers: true
+strictPeerDependencies: false
